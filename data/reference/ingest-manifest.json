@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-09T19:50:17.898Z",
+  "generatedAt": "2026-11-16T19:37:28.396Z",
   "sources": {
     "census_acs": {
       "ok": false,
@@ -33,7 +33,7 @@
       "asOf": "2025",
       "countyRows": 90,
       "marketValues": 78,
-      "seconds": 1.8
+      "seconds": 1.6
     },
     "irs_soi": {
       "ok": true,
@@ -42,7 +42,7 @@
       "asOf": "2023",
       "countyRows": 864,
       "marketValues": 59,
-      "seconds": 1.2
+      "seconds": 2
     },
     "zillow_zhvi": {
       "ok": true,
@@ -51,7 +51,7 @@
       "asOf": "2026-09",
       "countyRows": 3071,
       "marketValues": 158,
-      "seconds": 0.9
+      "seconds": 0.2
     },
     "fema_nri": {
       "ok": false,
