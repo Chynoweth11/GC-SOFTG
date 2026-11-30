@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-23T21:27:05.199Z",
+  "generatedAt": "2026-11-30T22:37:38.172Z",
   "sources": {
     "census_acs": {
       "ok": false,
       "label": "U.S. Census Bureau — American Community Survey 5-year",
       "url": "https://api.census.gov/data/{year}/acs/acs5",
       "error": "invalid JSON: Unexpected token '<', \"<html styl\"... is not valid JSON",
-      "seconds": 1
+      "seconds": 0
     },
     "census_pep": {
       "ok": true,
@@ -15,7 +15,7 @@
       "asOf": "2025",
       "countyRows": 3144,
       "marketValues": 156,
-      "seconds": 0.4
+      "seconds": 0.1
     },
     "census_bps": {
       "ok": true,
@@ -24,7 +24,7 @@
       "asOf": "2025",
       "countyRows": 3029,
       "marketValues": 156,
-      "seconds": 0.3
+      "seconds": 0
     },
     "bls_qcew": {
       "ok": true,
@@ -33,7 +33,7 @@
       "asOf": "2025",
       "countyRows": 90,
       "marketValues": 78,
-      "seconds": 13.4
+      "seconds": 1.8
     },
     "irs_soi": {
       "ok": true,
@@ -42,7 +42,7 @@
       "asOf": "2024",
       "countyRows": 849,
       "marketValues": 60,
-      "seconds": 0.8
+      "seconds": 0.4
     },
     "zillow_zhvi": {
       "ok": true,
@@ -51,7 +51,7 @@
       "asOf": "2026-10",
       "countyRows": 3107,
       "marketValues": 158,
-      "seconds": 0.6
+      "seconds": 0.5
     },
     "fema_nri": {
       "ok": false,
