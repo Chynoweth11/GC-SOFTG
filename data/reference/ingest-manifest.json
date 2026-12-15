@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:53:29.751Z",
+  "generatedAt": "2026-12-15T06:40:17.038Z",
   "sources": {
     "census_acs": {
       "ok": false,
@@ -33,7 +33,7 @@
       "asOf": "2025",
       "countyRows": 90,
       "marketValues": 78,
-      "seconds": 1.4
+      "seconds": 8.3
     },
     "irs_soi": {
       "ok": true,
@@ -58,7 +58,7 @@
       "label": "FEMA — National Risk Index (county table)",
       "url": "https://hazards.fema.gov/nri/data-resources",
       "error": "unzip failed: not a zip archive (no EOCD)",
-      "seconds": 0
+      "seconds": 0.1
     }
   },
   "fieldCounts": {
